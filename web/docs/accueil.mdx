@@ -109,56 +109,13 @@ Ce cours vise à vous faire intégrer les connaissances et les aptitudes acquise
         id: "dispos-prof1",
         label: "Dispos prof",
         icon: "⏰",
-        component:
-        <div style={{ display: 'flex', justifyContent: 'center' }}>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Jour</th>
-                        <th>Plage horaire</th>
-                        <th>Local</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Lundi</td>
-                        <td>11h30 - 12h</td>
-                        <td>bureau</td>
-                    </tr>
-                    <tr>
-                        <td rowspan="2">Mardi</td>
-                        <td>11h - 12h</td>
-                        <td>D-0008</td>
-                    </tr>
-                    <tr>
-                        <td>12h - 13h30</td>
-                        <td>bureau</td>
-                    </tr>
-                    <tr>
-                        <td>Mercredi</td>
-                        <td>8h15 - 9h</td>
-                        <td>D-0007</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
+        href: "https://info.cegepmontpetit.ca/mathieu.dupont/"
     },
     {
         id: "dispos-labos",
         label: "Dispos labos",
         icon: "🖥️",
-        component:
-        <div>
-            <iframe
-                src={useBaseUrl('/pdf/horairelabos.pdf')}
-                style={{
-                    width: '100%',
-                    aspectRatio: '1 / 1.294',   // hauteur d’une page PDF letter US
-                    border: 'none',
-                }}
-                title="Disponibilités des labos"
-            />
-        </div>
+        href: "https://info.cegepmontpetit.ca/locaux/#horaire-laboratoires"
     },
     {
         id: "contrat_ia",
