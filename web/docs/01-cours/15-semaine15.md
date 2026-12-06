@@ -14,16 +14,6 @@ Cette évaluation vise à vous amener à :
 
 👉 Il ne s’agit ni d’un résumé du projet, ni d’une justification de votre note, mais d’un **exercice de réflexion critique**.
 
-:::info-nt
-
-Ce cours sera consacré à trois étapes :
-
-1. Finalisation de l’auto-évaluation individuelle
-2. Remise de l’auto-évaluation
-3. Sondage de rétroaction sur le cours
-
-Le sondage servira à améliorer le cours pour la prochaine cohorte.
-:::
 
 ## 📌 Modalités
 
@@ -32,7 +22,7 @@ Le sondage servira à améliorer le cours pour la prochaine cohorte.
 
 - Les questions sont publiées d’avance afin de vous permettre de réfléchir à votre démarche et de préparer des exemples concrets.
 
-- Remettez un **PDF** individuel contenant vos réponses aux quatre questions.
+- Remettez un **PDF** individuel contenant vos réponses aux quatre questions. Vous pouvez utiliser l'outil de votre choix pour rédiger vos réponses (Typst, Word, etc.) et le convertir en PDF.
 
 - La mise en page n’est pas évaluée. Le document doit simplement être clair, lisible et indiquer votre nom et votre équipe.
 
