@@ -129,7 +129,7 @@ const config = {
                         position: "right",
                     },
                     {
-                        label: "4A4 (Réseaux de neurones)",
+                        label: "4A4 (Intelligence artificielle)",
                         href: `https://info.cegepmontpetit.ca/420-4A4/`,
                         position: "right",
                     },
