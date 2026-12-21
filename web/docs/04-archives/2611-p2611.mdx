@@ -1,0 +1,38 @@
+---
+title: A26 - Analyse de constellations
+hide_table_of_contents: true
+---
+
+import Row from "../../src/components/Row";
+import Column from "../../src/components/Column";
+
+# Analyse de constellations : 2 modèles
+
+<div
+    style={{
+        margin: "1.5rem 0 2rem 0",
+        padding: "1.25rem",
+        border: "1px solid var(--ifm-color-emphasis-300)",
+        borderRadius: "14px",
+        background: "var(--ifm-background-surface-color)",
+    }}
+>
+    <Row>
+        <Column>
+            <h3>Description</h3>
+
+            <p>
+                Nous avons comparé deux approches pour reconnaître les constellations sur des photos du ciel nocturne : l’apprentissage profond et la reconnaissance de motifs géométriques. Le modèle d’intelligence artificielle YOLOv8n s’est révélé nettement plus fiable, avec un taux de reconnaissance de 96 à 100 % pour 14 des 15 constellations étudiées, contre 45,1 % pour l’algorithme géométrique, plus sensible au bruit numérique.
+            </p>
+        </Column>
+
+        <Column>
+            <h3>Réalisation</h3>
+
+            <ul>
+                <li>Kaifeng Su</li>
+                <li>Zakaria Aissaoui</li>
+            </ul>
+        </Column>
+    </Row>
+</div>
