@@ -5,6 +5,8 @@ hide_table_of_contents: true
 
 import Row from "../../src/components/Row";
 import Column from "../../src/components/Column";
+import { useEffect, useState } from "react";
+import useBaseUrl from "@docusaurus/useBaseUrl";
 
 # Masse planétaire et orbite d’un satellite
 
@@ -37,3 +39,43 @@ import Column from "../../src/components/Column";
         </Column>
     </Row>
 </div>
+
+
+export function DiaporamaOrbites() {
+    const dossier = useBaseUrl("/img/projets_A26/");
+    const [image, setImage] = useState(1);
+    const [enPause, setEnPause] = useState(null);
+    useEffect(() => {
+        if (enPause === null) {
+            setEnPause(window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+            return;
+        }
+        if (enPause) return;
+        const minuterie = setInterval(() => setImage(i => i % 5 + 1), 2000);
+        return () => clearInterval(minuterie);
+    }, [enPause]);
+    return (
+        <div style={{ position: "relative", marginBottom: "1rem" }}>
+            {[1, 2, 3, 4, 5].map(numero => (
+                <img
+                    key={numero}
+                    src={`${dossier}IMP${numero}.png`}
+                    alt={`Trajectoire simulée du satellite autour de la Terre, vue ${numero} sur 5`}
+                    width={1917}
+                    height={1078}
+                    style={{ display: numero === image ? "block" : "none", width: "100%", height: "auto", borderRadius: "12px" }}
+                />
+            ))}
+            <button
+                type="button"
+                className="button button--secondary button--sm"
+                style={{ position: "absolute", right: "0.75rem", bottom: "0.75rem" }}
+                onClick={() => setEnPause(!enPause)}
+            >
+                {enPause ? "Reprendre" : "Pause"}
+            </button>
+        </div>
+    );
+}
+
+<DiaporamaOrbites />
